@@ -12,6 +12,16 @@
 | updated_at      | datetime  | not null                  |
 | friend_id       | integer   | unique                    |
 ```
+
+* index on `username, unique: true`
+* index on `session_token, unique: true`
+
+
+* has_many `routes`
+* has_many `workouts`
+* has_many `friends`
+
+
 **`routes`**
 
 ```
@@ -27,6 +37,12 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 ```
+
+* index on `name, unique: true`
+
+
+* belongs_to `user`
+
 
 **`workouts`**
 
@@ -45,6 +61,8 @@
 | updated_at   | datetime  | not null                       |
 ```
 
+* belongs_to `user`
+
 **`comments`**
 
 ```
@@ -57,3 +75,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | string    | not null                       |
 ```
+
+* `user_id` references `users`
+* `workout_id` references `workouts`
+* index on `[:workout_id, :user_id], unique: true`
