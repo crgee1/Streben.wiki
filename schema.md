@@ -1,4 +1,4 @@
-**`users`**
+## **`users`**
 
 
 ```
@@ -22,7 +22,7 @@
 * has_many `friends`
 
 
-**`routes`**
+## **`routes`**
 
 ```
 | column name | data type | details                        |
@@ -44,7 +44,7 @@
 * belongs_to `user`
 
 
-**`workouts`**
+## **`workouts`**
 
 ```
 | column name  | data type | details                        |
@@ -63,7 +63,7 @@
 
 * belongs_to `user`
 
-**`comments`**
+## **`comments`**
 
 ```
 | column name | data type | details                        |
