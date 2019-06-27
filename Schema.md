@@ -10,5 +10,6 @@
 | updated_at      | string    | not null                  |
 | friend_id       | string    | unique                    |
 | created_at      | string    | not null                  |
+``
 
 **routes**
