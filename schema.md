@@ -30,7 +30,7 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | distance    | string    | not null                       |
-| duration    | integer   | not null                       |
+| duration    | time      | not null                       |
 | elevation   | integer   | not null                       |
 | name        | string    | not null, indexed, unique      |
 | description | text      |                                |
@@ -52,7 +52,7 @@
 | id           | integer   | not null, primary key          |
 | user_id      | integer   | not null, indexed, foreign key |
 | distance     | string    | not null                       |
-| duration     | integer   | not null                       |
+| duration     | time      | not null                       |
 | elevation    | integer   | not null                       |
 | name         | string    | not null                       |
 | workout_type | string    | not null, indexed, unique      |
