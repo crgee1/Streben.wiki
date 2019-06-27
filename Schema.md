@@ -1,4 +1,5 @@
 **users**
+`food`
 
 ```
 | column name     | data type | details                   |
