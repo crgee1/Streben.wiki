@@ -1,4 +1,12 @@
+```
+**Users**
 
-user_id references users
-chirp_id references chirps
-index on [:chirp_id, :user_id], unique: true
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| username        | string    | not null, indexed, unique |
+| password_digest | string    | not null                  |
+| session_token   | string    | not null, indexed, unique |
+| created_at      | string    | not null                  |
+| updated_at      | string    | not null                  |
+| friend_id       | string    | unique                    |
+| created_at      | string    | not null                  |
