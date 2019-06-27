@@ -1,5 +1,5 @@
 **`users`**
-`food`
+
 
 ```
 | column name     | data type | details                   |
@@ -11,6 +11,5 @@
 | updated_at      | string    | not null                  |
 | friend_id       | string    | unique                    |
 | created_at      | string    | not null                  |
-`food`
-
+```
 **routes**
