@@ -70,7 +70,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
-| workout_id  | string    | not null                       |
+| workout_id  | string    | not null, indexed, foreign key |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
