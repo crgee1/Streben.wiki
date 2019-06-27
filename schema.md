@@ -1,7 +1,7 @@
+# Database Schema and Associations
+
 ## **`users`**
 
-
-```
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -11,7 +11,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 | friend_id       | integer   | unique                    |
-```
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
@@ -24,7 +23,6 @@
 
 ## **`routes`**
 
-```
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -36,7 +34,6 @@
 | description | text      |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-```
 
 * index on `name, unique: true`
 
@@ -46,7 +43,6 @@
 
 ## **`workouts`**
 
-```
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
@@ -59,13 +55,11 @@
 | description  | text      |                                |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
-```
 
 * belongs_to `user`
 
 ## **`comments`**
 
-```
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -74,7 +68,6 @@
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-```
 
 * `user_id` references `users`
 * `workout_id` references `workouts`
