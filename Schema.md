@@ -73,7 +73,7 @@
 | workout_id  | string    | not null                       |
 | body        | text      | not null                       |
 | created_at  | datetime  | not null                       |
-| updated_at  | string    | not null                       |
+| updated_at  | datetime    | not null                       |
 ```
 
 * `user_id` references `users`
