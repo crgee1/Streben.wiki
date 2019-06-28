@@ -17,8 +17,8 @@
 
 * has_many `routes`
 * has_many `workouts`
-* has_many `friends` through `friendships`
 * has_many `friendships`
+* has_many `friends` through `friendships`
 
 ## **`routes`**
 
