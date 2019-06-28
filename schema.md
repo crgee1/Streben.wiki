@@ -10,7 +10,6 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-| friend_id       | integer   | unique                    |
 
 * index on `username, unique: true`
 * index on `session_token, unique: true`
@@ -72,3 +71,12 @@
 * `user_id` references `users`
 * `workout_id` references `workouts`
 * index on `[:workout_id, :user_id], unique: true`
+
+## **`friendships`**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, foreign key  |
+|friend_id    | integer   | not null, foreign key          |
+
+* index on `[:user_id, :friend_id], unique: true`
