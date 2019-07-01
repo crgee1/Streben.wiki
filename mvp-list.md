@@ -30,11 +30,3 @@ Streben is a Strava clone that allows you to add routes, workouts, friends and t
 * Users have friends' workouts appear on workout feed
 
 ### 8. Production README (07/13/2019, 0.5 days)
-
-* Creating Routes
-* Saving Workouts
-* Workout Feed
-* Workout Stats/Totals
-* Bonus: Friends
-* Bonus: Workout Comments
-* Bonus: Social Feed
