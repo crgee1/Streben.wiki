@@ -34,4 +34,4 @@ Bonus
 * Users have friends' workouts appear on workout feed
 
 ### 2. Comments
-* Users are able to comment on workouts on the activity feed
+* Users are able to comment on workouts on the workout feed
