@@ -26,9 +26,9 @@ The following routes, defined in App, will render components between `NavBar` an
   * `WorkoutIndex`
     * `WorkoutIndexItem`
 * `/workouts/new`
-  * WorkoutForm
+  * `WorkoutForm`
 * `/workouts/edit`
-  * WorkoutForm
+  * `WorkoutForm`
 * `/profile`
   * `ProfileComponent`
 * `/profile/friends`
