@@ -25,8 +25,13 @@ Streben is a Strava clone that allows you to add routes, workouts, friends and t
 ### 6. Workout Stats/Totals (07/11/19, 1 day)
 * Stat totals appear on users homepage
 
-### 7. Add Friends (07/12/2019, 1 day)
+### 7. Production README (07/12/2019, 0.5 days)
+
+Bonus
+ 
+### 1. Friends
 * Users are able to add other users
 * Users have friends' workouts appear on workout feed
 
-### 8. Production README (07/13/2019, 0.5 days)
+### 2. Comments
+* Users are able to comment on workouts on the activity feed
