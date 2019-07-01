@@ -27,5 +27,10 @@
 * `DELETE /api/routes/:id` - destroy route
 
 ### `comments`
-* `POST /api/workout/:workout_id/comment` - comment a workout
+* `POST /api/workout/:workout_id/comment` - comment on a workout
 * `DELETE /api/workout/:workout_id/comment` - remove a comment
+
+### `friendships`
+* `GET /api/friendships` - returns friends
+* `POST /api/friendships` - add a friend
+* `DELETE /api/friendships` - remove a friend
