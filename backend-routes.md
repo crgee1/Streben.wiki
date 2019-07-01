@@ -7,6 +7,7 @@
 ### `users`
 * `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
+* `GET /api/users/:id` - returns a single user's information
 
 ### `session`
 * `POST /api/session` - log in
