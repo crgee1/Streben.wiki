@@ -5,22 +5,16 @@
       1: {
         id: 1,
         username: "Sonic",
-        routes: [1,2],
-        workouts: [1,2],
         friends: [2]
       },
       2: {
         id: 1,
         username: "Knuckles",
-        routes: [3],
-        workouts: [3],
         friends: [1]
       },
       3: {
         id: 1,
         username: "Tails",
-        routes: [4],
-        workouts: [4],
         friends: []
       }
     }, 
