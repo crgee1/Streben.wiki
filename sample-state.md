@@ -21,7 +21,7 @@
     routes: {
         1: {
             id: 1,
-            user_id: 1,
+            userId: 1,
             distance: 3,
             duration: 00:30,
             elevation: 100,
@@ -30,53 +30,53 @@
         },
         2: {
             id: 2,
-            user_id: 1,
+            userId: 1,
             distance: 2,
             duration: 00:45,
             elevation: 200,
-            name: 'stright line',
+            name: 'straight line',
             description: 'no round trip'
         }
     },
     workouts: {
         1: {
             id: 1,
-            user_id: 1,
+            userId: 1,
             distance: 7,
             duration: 01:30,
             elevation: 630,
             name: 'loop run',
-            workout_type: 'run'
+            workoutType: 'run'
             description: 'gotta go fast'
         },
         2: {
             id: 2,
-            user_id: 1,
+            userId: 1,
             distance: 10,
             duration: 02:45,
             elevation: 400,
             name: 'tourny',
-            workout_type: 'race'
+            workoutType: 'race'
             description: 'gotta go faster'
         }
     },
     comments: {
         1: {
             id: 1,
-            user_id: 1,
-            workout_id: 3,
+            userId: 1,
+            workoutId: 3,
             body: 'keep it up!'
         },
         2: {
             id: 2,
-            user_id: 2,
-            workout_id: 3,
+            userId: 2,
+            workoutId: 3,
             body: 'wow!!!'
         },
         3: {
             id: 1,
-            user_id: 1,
-            workout_id: 1,
+            userId: 1,
+            workoutId: 1,
             body: 'new personal record'
         }
     }
