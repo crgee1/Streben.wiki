@@ -7,7 +7,7 @@ Streben is a Strava clone that allows you to add routes, workouts, friends and t
 ### 2. New account creation, login, and guest/demo login (07/04/19, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in
 
 ### 3. Routes (07/06/19, 2 days)
 * Logged in users can create routes
