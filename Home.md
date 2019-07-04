@@ -1,6 +1,6 @@
 Welcome to the FSP wiki!
 
-# Streben / GottaGoFast Design Documents
+# Streben Design Documents
 
 [Streben Live](https://streben.herokuapp.com/#/)
 
