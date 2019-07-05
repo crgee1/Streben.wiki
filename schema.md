@@ -46,7 +46,7 @@
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
 | `route_id`       | integer   | not null, indexed, foreign key     |
-| `ord`        | integer    | not null |
+| `order`        | integer    | not null |
 | `latitude` | float    | not null                  |
 | `longitude`   | float    | not null |
 | `created_at`      | datetime  | not null                  |
