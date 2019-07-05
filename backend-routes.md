@@ -27,6 +27,13 @@
 * `PATCH /api/routes/:id` - edit route
 * `DELETE /api/routes/:id` - destroy route
 
+### `locations`
+* `GET /api/routes` - returns locations
+* `GET /api/routes/:id` - returns location
+* `POST /api/routes` - create location
+* `PATCH /api/routes/:id` - edit location
+* `DELETE /api/routes/:id` - destroy location
+
 ### `comments`
 * `POST /api/workout/:workout_id/comment` - comment on a workout
 * `DELETE /api/workout/:workout_id/comment` - remove a comment
