@@ -38,7 +38,20 @@
 
 
 * belongs_to `user`
+* has_many `locations`
 
+## **`locations`**
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| `id`              | integer   | not null, primary key     |
+| `ord`        | integer    | not null |
+| `latitude` | float    | not null                  |
+| `longitude`   | float    | not null |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
+* belongs_to `route`
 
 ## **`workouts`**
 
