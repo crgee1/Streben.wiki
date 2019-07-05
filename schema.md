@@ -45,6 +45,7 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
+| `route_id`       | integer   | not null, indexed, foreign key     |
 | `ord`        | integer    | not null |
 | `latitude` | float    | not null                  |
 | `longitude`   | float    | not null |
