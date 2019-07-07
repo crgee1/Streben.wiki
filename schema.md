@@ -63,8 +63,8 @@
 | `distance`     | float     | not null                       |
 | `duration`     | integer     | not null                       |
 | `elevation`    | integer   | not null                       |
-| `name`         | string    | not null                       |
-| `workout_type` | string    | not null, indexed, unique      |
+| `name`         | string    | not null, indexed, unique                       |
+| `workout_type` | string    | not null     |
 | `description`  | text      |                                |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
